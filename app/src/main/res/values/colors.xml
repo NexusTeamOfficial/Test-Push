@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimaryDark">#FF0084C2</color>
+    <color name="colorTertiary">#FF7D5260</color>
+    <color name="colorSurface">#FFFFFBFE</color>
+    <color name="colorControlNormal">#FF008DCD</color>
+    <color name="colorSecondary">#FF008DCD</color>
+    <color name="colorError">#FFB3261E</color>
+    <color name="colorOnError">#FFFFFFFF</color>
+    <color name="colorErrorContainer">#FFF9DEDC</color>
+    <color name="colorOutline">#FF79747E</color>
+    <color name="colorAccent">#FF008DCD</color>
+    <color name="colorOnSecondary">#FFFFFFFF</color>
+    <color name="colorPrimaryContainer">#FFEADDFF</color>
+    <color name="colorSecondaryContainer">#FF008DCD</color>
+    <color name="colorInverseSurface">#FF313033</color>
+    <color name="colorTertiaryContainer">#FFFFD8E4</color>
+    <color name="colorOnTertiary">#FFFFFFFF</color>
+    <color name="colorInverseOnSurface">#FFF4EFF4</color>
+    <color name="colorInversePrimary">#FFD0BCFF</color>
+    <color name="colorOnSecondaryContainer">#FF1D192B</color>
+    <color name="colorPrimary">#FF008DCD</color>
+    <color name="colorBackground">#FFFFFBFE</color>
+    <color name="colorOutlineVariant">#FFCAC4D0</color>
+    <color name="colorSurfaceVariant">#FFE7E0EC</color>
+    <color name="colorOnErrorContainer">#FF410E0B</color>
+    <color name="colorOnSurface">#FF1C1B1F</color>
+    <color name="colorControlHighlight">#FF008DCD</color>
+    <color name="colorOnBackground">#FF1C1B1F</color>
+    <color name="colorOnTertiaryContainer">#FF31111D</color>
+    <color name="colorOnPrimary">#FFFFFFFF</color>
+    <color name="colorOnSurfaceVariant">#FF49454F</color>
+    <color name="colorOnPrimaryContainer">#FF21005D</color>
+</resources>
